@@ -1,25 +1,27 @@
 # Marlon Santos
 
-**Back-end Developer** · Python · FastAPI · PostgreSQL\
-Bahia, Brazil (UTC−3) · Open to remote roles worldwide and on-site roles in Brazil
+**Português** | [English](README.en.md)
+
+**Desenvolvedor Back-end** · Python · FastAPI · PostgreSQL\
+Bahia, Brasil · Aberto a vagas remotas (Brasil e exterior) e presenciais no Brasil
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/msantt)
-[![Resume](https://img.shields.io/badge/Resume-111827?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/12JhxRbQdsLOwP6qZf1aDNbgeZvMbwJ2G/view?usp=sharing)
+[![Currículo](https://img.shields.io/badge/Currículo-111827?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/12JhxRbQdsLOwP6qZf1aDNbgeZvMbwJ2G/view?usp=sharing)
 
-I build back-end systems for real operations: APIs with clear domain rules, access control, audit trails and real-time updates. I'm a Systems Development student, and my main project runs the shipping floor of the company where I work.
+Desenvolvo sistemas back-end para operações reais: APIs com regras de negócio claras, controle de acesso, trilha de auditoria e atualização em tempo real. Estudo Engenharia de Software, e meu projeto principal roda na expedição da empresa onde trabalho.
 
-## Featured projects
+## Projetos em destaque
 
-### [ControleEntrega](https://github.com/msantt/ControleEntrega): pallet-level shipping control
+### [ControleEntrega](https://github.com/msantt/ControleEntrega): controle de expedição por palete
 
-A logistics system that tracks every order from invoice to delivery, one pallet at a time:\
-`Order → Invoice → Pallet (QR code) → Live dispatch`.
+Sistema de logística que acompanha cada pedido, do faturamento à entrega, um palete de cada vez:\
+`Pedido → Nota fiscal → Palete (QR code) → Despacho ao vivo`.
 
-- **State machine for pallets.** Each scan moves a pallet through `WAITING → PICKED → LOADED → IN TRANSIT → DELIVERED`, with refusal and return paths. Order status is derived from its pallets, never typed by hand.
-- **Real-time dispatch board and map** over WebSocket: cards change columns as handheld scanners read pallets.
-- **Role-based access** by department, role and level (24 permissions), with per-person overrides, invite-only accounts, bcrypt and JWT, and login rate limiting by email and by IP.
-- **Full audit trail.** Every scan, cancellation and access change is recorded with who did it and on which device.
-- **Layered architecture.** Each domain module is split into router → service → repository → models. Versioned migrations with Alembic, tested with pytest.
+- **Máquina de estados dos paletes.** Cada bipagem move o palete por `AGUARDANDO → SEPARADO → CARREGADO → EM TRÂNSITO → ENTREGUE`, com caminhos de recusa e devolução. O status do pedido é calculado a partir dos paletes, nunca digitado à mão.
+- **Quadro e mapa de despacho em tempo real** via WebSocket: os cards mudam de coluna conforme os coletores bipam os paletes.
+- **Acesso por responsabilidade:** setor, cargo e nível (24 permissões), com exceções por pessoa, contas só por convite, bcrypt e JWT, e limite de tentativas de login por email e por IP.
+- **Trilha de auditoria completa.** Toda bipagem, cancelamento e mudança de acesso fica registrada com quem fez e em qual aparelho.
+- **Arquitetura em camadas.** Cada módulo de domínio é dividido em router → service → repository → models. Migrations versionadas com Alembic e testes com pytest.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
@@ -28,21 +30,21 @@ A logistics system that tracks every order from invoice to delivery, one pallet 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-### [SUITS](https://github.com/msantt/SUITS): legal case tracking
+### [SUITS](https://github.com/msantt/SUITS): acompanhamento de processos jurídicos
 
-Tracks legal cases in one place: status, filings and the history of every action.
+Centraliza processos jurídicos em um só lugar: status, movimentações e o histórico de cada ação.
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
 ## Stack
 
-**Main:** Python, FastAPI, SQLAlchemy, PostgreSQL, Alembic, pytest, React, Docker, Git
+**Principal:** Python, FastAPI, SQLAlchemy, PostgreSQL, Alembic, pytest, React, Docker, Git
 
-**Also worked with:** Java, Node.js, Flutter/Dart, MySQL/MariaDB, MongoDB
+**Também já trabalhei com:** Java, Node.js, Flutter/Dart, MySQL/MariaDB, MongoDB
 
-**Interests:** application security and pentest tooling (Kali Linux lab)
+**Interesses:** segurança de aplicações e ferramentas de pentest (laboratório com Kali Linux)
 
-## Languages
+## Idiomas
 
-Portuguese (native) · English
+Português (nativo) · Inglês (básico, estudando)
