@@ -13,7 +13,7 @@ Bahia, Brazil (UTC−3) · Open to remote roles worldwide and on-site roles in B
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/msantt)
 [![Resume](https://img.shields.io/badge/Resume-111827?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/12JhxRbQdsLOwP6qZf1aDNbgeZvMbwJ2G/view?usp=sharing)
 
-I build back-end systems for real operations: APIs with clear domain rules, access control, audit trails and real-time updates. I'm a Software Engineering student, and my main project is a shipping system I'm preparing to roll out at the company where I work.
+I build back-end systems for real operations: APIs with clear domain rules, access control, audit trails and real-time updates. I'm a Software Engineering student, and my main project is a pallet-level shipping control system, built around the real workflow of a factory.
 
 ## Featured projects
 
