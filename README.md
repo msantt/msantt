@@ -13,7 +13,7 @@ Bahia, Brasil · Aberto a vagas remotas (Brasil e exterior) e presenciais no Bra
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/msantt)
 [![Currículo](https://img.shields.io/badge/Currículo-111827?style=flat-square&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/12JhxRbQdsLOwP6qZf1aDNbgeZvMbwJ2G/view?usp=sharing)
 
-Desenvolvo sistemas back-end para operações reais: APIs com regras de negócio claras, controle de acesso, trilha de auditoria e atualização em tempo real. Estudo Engenharia de Software, e meu projeto principal roda na expedição da empresa onde trabalho.
+Desenvolvo sistemas back-end para operações reais: APIs com regras de negócio claras, controle de acesso, trilha de auditoria e atualização em tempo real. Estudo Engenharia de Software, e meu projeto principal é um sistema de expedição que estou preparando para usar na empresa onde trabalho.
 
 ## Projetos em destaque
 
