@@ -8,7 +8,7 @@ Bahia, Brazil (UTC−3) · Open to remote roles worldwide and on-site roles in B
 
 I build back-end systems for real operations: APIs with clear domain rules, access control, audit trails and real-time updates. I'm a Systems Development student, and my main project runs the shipping floor of the company where I work.
 
-## Featured project
+## Featured projects
 
 ### [ControleEntrega](https://github.com/msantt/ControleEntrega): pallet-level shipping control
 
