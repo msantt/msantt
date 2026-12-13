@@ -1,6 +1,11 @@
-# Marlon Santos
+<p align="right">
 
-[Português](README.md) | **English**
+[![Português](https://img.shields.io/badge/Português-009C3B?style=for-the-badge)](README.md)
+[![English](https://img.shields.io/badge/English-012169?style=for-the-badge)](README.en.md)
+
+</p>
+
+# Marlon Santos
 
 **Back-end Developer** · Python · FastAPI · PostgreSQL\
 Bahia, Brazil (UTC−3) · Open to remote roles worldwide and on-site roles in Brazil
